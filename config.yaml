@@ -1,0 +1,31 @@
+# Мем-бот для Instagram Reels: мемы в кружке с баннером Playerok.
+# Ключи (Instagram, Gemini, Telegram) лежат только в секрете GitHub BOT_CONFIG — в этом файле их нет и быть не должно.
+name: "Пинги"
+ig_accounts:           # Instagram-аккаунты с мемами в кружке (только бизнес/авторские — их видит API)
+  # ← сюда ники источников, по одному в строке, например:
+  # - nik_istochnika
+  []
+ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
+min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
+channels: []           # Telegram-каналы не используются
+min_seconds: 5
+max_seconds: 36        # Instagram через API отклоняет почти все ролики длиннее ~37 с
+min_funny: 0           # берём все подряд (ИИ проверяет только запрещёнку: рекламу, 18+, политику, наркотики, насилие)
+posts_per_run: 1
+caption_on_video: false
+banner_paths:          # баннер Playerok по их регламенту (публичная папка Playerok на Яндекс Диске)
+  default: "/MP4/Стандартный баннер/instagram1.mp4"
+backgrounds: backgrounds
+cover_url: ""          # пусто — обложка brand/cover.jpg берётся прямо из этого репозитория
+post_captions:
+  - "今日もペンギンと一緒に笑おう🐧✨"
+  - "最後まで見てね👀🔥"
+  - "これは笑うしかない🤣"
+  - "ペンギンの今日のおすすめ動画🐧🔥"
+  - "思わず二度見した…😳"
+  - "毎日更新中！フォローしてね🐧"
+  - "あなたならどうする？🤔"
+  - "友達に送ってあげて😂📲"
+hashtags: ""
+minutes_guard: false   # репозиторий открытый — минуты GitHub бесплатные
+min_gap_minutes: 40
