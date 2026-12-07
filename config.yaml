@@ -2,25 +2,10 @@
 # Ключи (Instagram, Gemini, Telegram) лежат только в секрете GitHub BOT_CONFIG — в этом файле их нет и быть не должно.
 name: "Тигрёнок"
 ig_accounts:           # Instagram-аккаунты с мемами в кружке (только бизнес/авторские — их видит API)
-  - kloperisos
-  - bino.reels
-  - dragonvkruge
-  - yavkruge
-  - cool_kryg
-  - smeh.ko
-  - sergoga14
-  - kamyshektv
-  - ywy.krug
-  - prikol_v_kruge2
-  - fertuzster
-  - krasnaya.panda77
-  - vikunyamil
-  - chamel1x
-  - memiquality
-  - drelkrug
-  - gus_krug
-  - bersokrug
-  - kinodavalko
+  - lampa.krugi        # 07.12: 55 роликов от 30 тыс., до 1,6 млн
+  - menbomz67          # 07.12: 58 роликов от 30 тыс., до 4,7 млн
+  - kolkoly4           # 07.12: 39 роликов от 30 тыс., до 3,9 млн
+  - ugarboroda         # 07.12: 32 ролика от 30 тыс., до 788 тыс.
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
 min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
 channels: []           # Telegram-каналы не используются
