@@ -1,10 +1,26 @@
 # Мем-бот для Instagram Reels: мемы в кружке с баннером Playerok.
 # Ключи (Instagram, Gemini, Telegram) лежат только в секрете GitHub BOT_CONFIG — в этом файле их нет и быть не должно.
-name: "Пинги"
+name: "Тигрёнок"
 ig_accounts:           # Instagram-аккаунты с мемами в кружке (только бизнес/авторские — их видит API)
-  # ← сюда ники источников, по одному в строке, например:
-  # - nik_istochnika
-  []
+  - kloperisos
+  - bino.reels
+  - dragonvkruge
+  - yavkruge
+  - cool_kryg
+  - smeh.ko
+  - sergoga14
+  - kamyshektv
+  - ywy.krug
+  - prikol_v_kruge2
+  - fertuzster
+  - krasnaya.panda77
+  - vikunyamil
+  - chamel1x
+  - memiquality
+  - drelkrug
+  - gus_krug
+  - bersokrug
+  - kinodavalko
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
 min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
 channels: []           # Telegram-каналы не используются
@@ -18,14 +34,18 @@ banner_paths:          # баннер Playerok по их регламенту (�
 backgrounds: backgrounds
 cover_url: ""          # пусто — обложка brand/cover.jpg берётся прямо из этого репозитория
 post_captions:
-  - "今日もペンギンと一緒に笑おう🐧✨"
+  - "今日もトラちゃんと一緒に笑おう🐯✨"
   - "最後まで見てね👀🔥"
   - "これは笑うしかない🤣"
-  - "ペンギンの今日のおすすめ動画🐧🔥"
+  - "トラちゃんの今日のおすすめ動画🐯🔥"
   - "思わず二度見した…😳"
-  - "毎日更新中！フォローしてね🐧"
+  - "毎日更新中！フォローしてね🐯"
   - "あなたならどうする？🤔"
   - "友達に送ってあげて😂📲"
 hashtags: ""
 minutes_guard: false   # репозиторий открытый — минуты GitHub бесплатные
 min_gap_minutes: 40
+# Чтобы не выкладывать те же мемы, что соседние каналы из открытого репозитория (читается без ключа).
+shared_states:
+  - repo: chpokimoki622-sys/personal-reels-bot
+    files: [state.json, state_horse.json, state_kapi.json]
