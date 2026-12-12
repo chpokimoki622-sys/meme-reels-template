@@ -33,4 +33,4 @@ min_gap_minutes: 40
 # Чтобы не выкладывать те же мемы, что соседние каналы из открытого репозитория (читается без ключа).
 shared_states:
   - repo: chpokimoki622-sys/personal-reels-bot
-    files: [state.json, state_horse.json, state_kapi.json]
+    files: [state.json, state_horse.json, state_kapi.json, state_momo.json, state_dolphin.json, state_drako.json]
